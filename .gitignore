@@ -1,0 +1,90 @@
+﻿# =========================
+# .NET / Visual Studio
+# =========================
+ 
+# Build
+[Bb]in/
+[Oo]bj/
+ 
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+ 
+# Visual Studio Code
+.vscode/
+ 
+# Rider / JetBrains
+.idea/
+*.sln.iml
+ 
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+ 
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+project.assets.json
+project.nuget.cache
+ 
+# Logs
+*.log
+ 
+# Test results
+TestResults/
+*.trx
+ 
+# Coverage
+coverage/
+coverage.opencover.xml
+*.coverage
+*.coveragexml
+ 
+# ASP.NET Core
+wwwroot/lib/
+ 
+# User-specific configuration
+appsettings.Local.json
+appsettings.*.local.json
+ 
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+ 
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+ 
+# EF Core generated migrations snapshot
+# NÃO ignore a pasta Migrations se você usa EF Core Migrations.
+# Migrations devem normalmente ser versionadas no Git.
+ 
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+ 
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+ 
+# Linux
+*~
+ 
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
